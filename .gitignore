@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service_account*.json
+credentials.json
+token.json
+
+# Project config (contains sensitive sheet/Drive IDs and project-specific maps)
+cinema-director/freepik_automation/config.json
+
+# Generated output and caches
+cinema-director/output/
+cinema-director/data/
+cinema-director/freepik_automation/generated_images/
+cinema-director/freepik_automation/generated_images_v2/
+cinema-director/freepik_automation/rework_images/
+cinema-director/freepik_automation/character_refs/
+cinema-director/freepik_automation/location_cache/
+cinema-director/freepik_automation/pfm_cache/
+
+# Browser profiles
+.playwright-cli/
+freepik_profile/
+
+# IDE / OS
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+debate_logs/

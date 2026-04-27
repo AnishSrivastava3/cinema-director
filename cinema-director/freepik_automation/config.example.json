@@ -1,0 +1,30 @@
+{
+  "source_sheet_id": "YOUR_SOURCE_SHEET_ID",
+  "target_sheet_id": "YOUR_TARGET_SHEET_ID",
+  "target_tab": "YourTabName",
+  "drive_folder_id": "YOUR_DRIVE_FOLDER_ID",
+  "freepik_profile_dir": "/tmp/freepik_profile",
+  "brave_path": "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser",
+  "start_row": 2,
+  "end_row": 500,
+  "model": "Google Nano Banana Pro",
+  "aspect_ratio": "16:9",
+  "resolution": "2K",
+
+  "gender_map": {
+    "Jane Doe": "Female",
+    "John Smith": "Male"
+  },
+
+  "freepik_name_map": {
+    "Jane Doe": "Jane",
+    "John Smith": "John"
+  },
+
+  "freepik_name_map_lower": {
+    "jane": "Jane",
+    "jane doe": "Jane",
+    "john": "John",
+    "john smith": "John"
+  }
+}
